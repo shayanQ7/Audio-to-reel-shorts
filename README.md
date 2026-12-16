@@ -1,4 +1,4 @@
-# Continuous Reel
+# 2d Animation Reel
 
 A Codex skill for turning a voiceover into a vertical animated explainer. The agent writes a new scene and camera path for each story. The included Three.js and CPU rendering starter provides the 2D character rig, materials, lighting and export tools. The default export is 1080 × 1920 at 30 fps.
 
