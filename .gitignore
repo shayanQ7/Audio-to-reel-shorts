@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+*.bin
+*.ppm
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.mp3
+*.zip
+studio/studio
+.env*
+studio/studio.exe
