@@ -1,0 +1,4 @@
+interface:
+  display_name: "Continuous Reel"
+  short_description: "Animate voiceovers with continuous camera moves"
+  default_prompt: "Use $continuous-reel to animate my attached voiceover and show preview frames."
