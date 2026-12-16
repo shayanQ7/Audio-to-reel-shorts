@@ -1,12 +1,16 @@
 # Continuous Reel
 
-A Codex skill for turning a voiceover into a vertical animated explainer. The agent writes a new scene and camera path for each story. The included Three.js and CPU rendering starter provides the 2D character rig, materials, lighting and export tools.
+A Codex skill for turning a voiceover into a vertical animated explainer. The agent writes a new scene and camera path for each story. The included Three.js and CPU rendering starter provides the 2D character rig, materials, lighting and export tools. The default export is 1080 × 1920 at 30 fps.
 
-![Ship scale](references/98.jpg) ![Cabin window](references/881.jpg)
+| Ship scale | Waterline | Camera through a cabin window |
+| --- | --- | --- |
+| ![Ship dwarfing a character](references/98.jpg) | ![Submarine beneath a ship](references/161.jpg) | ![View through a round window](references/881.jpg) |
+
+See [the connected view](references/913.jpg) for a second frame from the window move. These are example frames from one project; every voiceover needs a newly authored scene.
 
 ## Install
 
-Copy this folder as `~/.codex/skills/continuous-reel` and start a fresh Codex chat. Attach a narration and try this prompt.
+Clone this repository, or download `continuous-reel.zip` from the repository and extract it. Copy the resulting `continuous-reel` folder as `~/.codex/skills/continuous-reel` and start a fresh Codex chat. The extracted folder must contain `SKILL.md`, `scripts/`, `assets/`, and `references/` together. Attach a narration and try this prompt.
 
 > Use $continuous-reel to animate this voiceover. Show me actual frames and a short camera test before the full render.
 
@@ -68,4 +72,8 @@ python3 "$SKILL/scripts/patch.py" . reel.mp4 88-110 150-175
 
 ## Assets
 
-The four stills illustrate the Zebra Ship Rev 4 visual style. The starter includes CC0 surface maps from [Poly Haven](https://polyhaven.com/license) for brick, concrete, metal plate, blue metal, denim, plywood and rough wood. Third party dependencies are installed separately. Keep private recordings and generated project files outside this repository.
+The four stills illustrate the Zebra Ship Rev 4 visual style. The starter includes CC0 surface maps from [Poly Haven](https://polyhaven.com/license) for brick, concrete, metal plate, blue metal, denim, plywood and rough wood. See [third-party notices](THIRD_PARTY_NOTICES.md) for provenance. Keep private recordings and generated project files outside this repository.
+
+## License
+
+Original code and instructions are [MIT licensed](LICENSE), including commercial use. Bundled Poly Haven textures are CC0. Installed dependencies retain their own licenses.
