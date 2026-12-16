@@ -1,0 +1,6 @@
+{
+  "name": "voiceover-reel",
+  "private": true,
+  "scripts": {"render": "python3 reel.py render ."},
+  "dependencies": {"three": "0.170.0", "@napi-rs/canvas": "1.2.1"}
+}
